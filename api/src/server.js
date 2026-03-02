@@ -24,8 +24,15 @@ app.use("/users", userRoutes);
 app.use("/tutor", authMiddleware , tutorRoutes);
 app.use("/solve", authMiddleware , solveRoutes);
 
-app.listen(8000, () => {
-    console.log("Server running on 8000");
+// app.listen(8000, () => {
+//     console.log("Server running on 8000");
+// });
+
+
+const PORT = process.env.PORT || 8000;
+
+app.listen(PORT, () => {
+    console.log(` Server running on port ${PORT}`);
 });
 
 export default app;
