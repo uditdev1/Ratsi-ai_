@@ -18,7 +18,8 @@ app.get("/" , (req, res) => {
         "success" : true,
         // "data" : "endpoint working"
 
-        "data" : "Ratsi AI backend is running successfully"
+        "data" : "Ratsi AI backend is running successfully",
+        "time" : new Date().toISOString()
     })
 })
 
