@@ -15,7 +15,7 @@ app.use(express.urlencoded({ extended: true }));
 
 app.get("/" , (req, res) => {
     res.status(200).json({
-        "success" : "true",
+        "success" : true,
         // "data" : "endpoint working"
 
         "data" : "Ratsi AI backend is running successfully"
